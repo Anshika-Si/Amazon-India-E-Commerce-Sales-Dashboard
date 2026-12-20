@@ -26,4 +26,4 @@ Cancelled lines contribute zero revenue. The notebook uses the median after that
 
 ## Source
 
-Based on [Tharun Kumar Srinivasan’s sales project](https://github.com/Tharun-Design/ecommerce-sales-dashboard) and its [sales workbook](https://github.com/Tharun-Design/ecommerce-sales-dashboard/blob/main/sales_dataset.xlsx). This AI-assisted reproduction checks the order counts and revenue assumptions and rebuilds the Power BI report.
+Based on Tharun Kumar Srinivasan’s sales project and its [sales workbook](https://github.com/Tharun-Design/ecommerce-sales-dashboard/blob/main/sales_dataset.xlsx).
